@@ -66,6 +66,10 @@ if it errors with 404, fix `C:/Users/USERNAME/scoop/buckets/main/bucket/gcc.json
             ]
         },
 ```
+* install zlib if it is not installed
+```sh
+powershell -Command "(New-Object Net.WebClient).DownloadFile('https://raw.githubusercontent.com/horta/zlib.install/master/install.bat', 'install.bat')"; ./install.bat
+```
 * build and install [TagLib](https://github.com/taglib/taglib)
 ```sh
 git clone https://github.com/taglib/taglib
