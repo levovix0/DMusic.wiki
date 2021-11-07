@@ -74,7 +74,7 @@ powershell -Command "(New-Object Net.WebClient).DownloadFile('https://raw.github
 ```sh
 git clone https://github.com/taglib/taglib
 cd taglib; md build; cd build
-cmake -G "MinGW Makefiles" -DCMAKE_INSTALL_PREFIX=C:\Libraries\taglib -DBUILD_SHARED_LIBS=OFF -DENABLE_STATIC_RUNTIME=ON ..
+cmake -G "MinGW Makefiles" -DCMAKE_INSTALL_PREFIX=C:\Libraries\taglib -DBUILD_SHARED_LIBS=OFF -DENABLE_STATIC_RUNTIME=ON -DWITH_ZLIB=OFF ..
 make
 make install
 ```
